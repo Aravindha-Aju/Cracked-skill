@@ -51,7 +51,7 @@ Tampermonkey is a browser extension that allows users to run custom JavaScript u
 2. Open **Dashboard**.
 3. Select **Create a new script (+)**.
 4. Remove the default template code.
-5. Open `skillrack-multiline-paste-fix.user.js` from this repository.
+5. Open `skillrack-fix.user.js` from this repository.
 6. Copy the complete source code.
 7. Paste it into the Tampermonkey editor.
 8. Press `Ctrl + S` to save.
